@@ -1,0 +1,17 @@
+{
+  "name": "voxelcraft",
+  "version": "1.0.0",
+  "description": "VoxelCraft - sandbox de voxels remasterizado",
+  "author": "VoxelCraft",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win --publish never" },
+  "dependencies": { "three": "0.160.1" },
+  "devDependencies": { "electron": "^31.0.0", "electron-builder": "^24.13.3" },
+  "build": {
+    "appId": "com.voxelcraft.game",
+    "productName": "VoxelCraft",
+    "files": ["main.js", "index.html", "game.js", "package.json"],
+    "win": { "target": ["nsis", "portable"] },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}
